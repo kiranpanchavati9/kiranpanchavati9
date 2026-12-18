@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Kiran Panchavati</h1>
+<h1 align="center">Kiran Panchavati</h1>
 <p align="center">
-  <strong>DevSecOps · Cloud Infrastructure · Security Automation</strong><br>
+  <strong>DevSecOps · Application Security · Security Automation</strong><br>
   Abu Dhabi, UAE 🇦🇪 · Open to DevSecOps Engineer roles
 </p>
 <p align="center">
@@ -10,39 +10,24 @@
   <a href="https://instagram.com/panchavati_kiran">Instagram</a>
 </p>
 
-I’m a tech lead and security consultant with 9+ years in cybersecurity. I use Terraform and Ansible to build infrastructure, GitHub Actions to deliver container images, and Splunk and SOAR to automate how security teams investigate and respond to alerts.
+**Tech Lead & Security Consultant at Help AG** with 9+ years of cybersecurity experience. Areas of focus include application security in restricted environments, Kubernetes observability and automated incident response.
 
-I’m looking for a DevSecOps role where I can bring application security, infrastructure automation and production monitoring into the same engineering team.
+## DevSecOps & application security
 
-## DevSecOps engineering
+- **Software composition analysis** — Offline Black Duck Detect scans of GitLab repositories, dependency analysis for npm and Gradle applications, and preparation of BDIO files for Black Duck SCA.
+- **Static application security testing** — Coverity SAST setup, build dependency checks and troubleshooting of private NuGet feed access for .NET 8 applications.
 
-### From a Git push to a container image
+## Kubernetes & observability
 
-I provision EC2 hosts with **Terraform** and use **Ansible** to run self-hosted GitHub Actions runners in Docker. When a developer pushes to `main`, the workflow checks out the code, builds a Docker image and pushes it to **Amazon ECR**. The runner uses the EC2 instance role to authenticate with AWS.
-
-### Kubernetes and observability
-
-I deploy workloads on **Amazon EKS** using Helm and Kubernetes manifests. For stateful services such as PostgreSQL, I configure persistent storage with the Amazon EBS CSI driver. I also use the **OpenTelemetry Collector** to forward Kubernetes logs to Splunk so teams can trace issues back to a namespace, pod or container.
-
-### Application security in restricted environments
-
-I run offline **Black Duck SCA** scans against GitLab repositories and generate BDIO files for analysis. I also set up **Coverity SAST** tooling and troubleshoot build prerequisites, including .NET SDK versions and access to private NuGet feeds.
+- **Ingress management** — NGINX Plus Ingress Controller deployment planning, container image preparation, private registry access and replica placement on dedicated platform nodes.
+- **Log collection** — Helm deployment of the Splunk OpenTelemetry Collector and verification of Kubernetes log delivery to Splunk through HTTP Event Collector.
 
 ## Splunk & SOAR automation
 
-- **Splunk deployment** — I use reusable Terraform modules to provision AWS infrastructure for development and production. Ansible roles then install and configure the distributed Splunk components.
-- **FortiSOAR approvals** — I build playbooks that combine VirusTotal and FortiSandbox results into an indicator risk rating. Analysts review the evidence through a two-stage approval process before blocking an indicator.
-- **Cortex XSOAR response** — I automate malicious IP updates to Palo Alto Panorama address groups and verify group membership after execution. I also work on matching Splunk events to XSOAR incidents so closure notes and reasons stay in sync.
-
-## Toolkit
-
-| Area | Technologies |
-| --- | --- |
-| SIEM & observability | Splunk Enterprise, Splunk ES, Microsoft Sentinel, Gemini Data, Cribl, OpenTelemetry, Grafana |
-| Security automation | FortiSOAR, Cortex XSOAR, Python, Bash |
-| Cloud & containers | AWS, Amazon EKS, Azure, Google Cloud, Linux, Docker, Kubernetes, Helm |
-| Infrastructure & delivery | Terraform, Ansible, Git, GitHub Actions, Jenkins |
-| Application security | Black Duck SCA, Black Duck Detect, Coverity SAST |
+- **Splunk Enterprise** — Multisite indexer and search head cluster design, platform upgrades, log forwarding and retention planning.
+- **Splunk and Cortex XSOAR** — Incident matching by Splunk event ID to synchronize closure status, reasons and analyst notes.
+- **FortiSOAR** — Automated indicator enrichment and risk scoring with VirusTotal and FortiSandbox, followed by two levels of approval for blocking requests.
+- **Cortex XSOAR and Panorama** — Automated firewall address group updates and verification of IP membership.
 
 ## Community & credentials
 
@@ -76,6 +61,9 @@ I run offline **Black Duck SCA** scans against GitLab repositories and generate 
 - Splunk Core Certified Power User
 - Splunk Core Certified User
 - Splunk Accredited Sales Engineer
+
+### Cribl observability
+
 - Cribl Certified Observability Engineer (CCOE) Admin
 - Cribl Certified Observability Engineer (CCOE) User
 
