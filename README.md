@@ -1,17 +1,7 @@
 <h1 align="center">Hi 👋, I'm Kiran Panchavati</h1>
 <p align="center">
-  <strong>Tech Lead & Security Consultant · Splunk Architecture · DevSecOps · SOAR</strong><br>
-  Abu Dhabi, UAE 🇦🇪
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SplunkTrust-Member%202025–2027-6335A0?style=for-the-badge" alt="SplunkTrust Member 2025–2027">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Kubernetes-CKA-326CE5?style=flat-square" alt="CKA">
-  <img src="https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7047EB?style=flat-square" alt="Terraform Associate">
-  <img src="https://img.shields.io/badge/Red%20Hat-RHCE%20%7C%20RHCSA-B00020?style=flat-square" alt="RHCE and RHCSA">
-  <img src="https://img.shields.io/badge/EC--Council-CEH-222222?style=flat-square" alt="CEH">
+  <strong>DevSecOps · Cloud Infrastructure · Security Automation</strong><br>
+  Abu Dhabi, UAE 🇦🇪 · Open to DevSecOps Engineer roles
 </p>
 <p align="center">
   <a href="https://linkedin.com/in/kiran-panchavati-65263b1a4">LinkedIn</a> ·
@@ -20,17 +10,46 @@
   <a href="https://instagram.com/panchavati_kiran">Instagram</a>
 </p>
 
-I’m a security consultant and tech lead with 9+ years of experience in cybersecurity. I build distributed Splunk environments, automate incident response, and help engineering teams integrate security checks into their build pipelines.
+I’m a tech lead and security consultant with 9+ years in cybersecurity. I use Terraform and Ansible to build infrastructure, GitHub Actions to deliver container images, and Splunk and SOAR to automate how security teams investigate and respond to alerts.
 
-## Certifications & recognition
+I’m looking for a DevSecOps role where I can bring application security, infrastructure automation and production monitoring into the same engineering team.
 
-**SplunkTrust Member (2025–2027)** · Recognized for technical contributions and leadership in the Splunk community.
+## DevSecOps engineering
 
-### Splunk architecture & consulting
+### From a Git push to a container image
 
-- Splunk Core Certified Consultant
-- Splunk Enterprise Certified Architect
-- Splunk Certified Cybersecurity Defense Architect
+I provision EC2 hosts with **Terraform** and use **Ansible** to run self-hosted GitHub Actions runners in Docker. When a developer pushes to `main`, the workflow checks out the code, builds a Docker image and pushes it to **Amazon ECR**. The runner uses the EC2 instance role to authenticate with AWS.
+
+### Kubernetes and observability
+
+I deploy workloads on **Amazon EKS** using Helm and Kubernetes manifests. For stateful services such as PostgreSQL, I configure persistent storage with the Amazon EBS CSI driver. I also use the **OpenTelemetry Collector** to forward Kubernetes logs to Splunk so teams can trace issues back to a namespace, pod or container.
+
+### Application security in restricted environments
+
+I run offline **Black Duck SCA** scans against GitLab repositories and generate BDIO files for analysis. I also set up **Coverity SAST** tooling and troubleshoot build prerequisites, including .NET SDK versions and access to private NuGet feeds.
+
+## Splunk & SOAR automation
+
+- **Splunk deployment** — I use reusable Terraform modules to provision AWS infrastructure for development and production. Ansible roles then install and configure the distributed Splunk components.
+- **FortiSOAR approvals** — I build playbooks that combine VirusTotal and FortiSandbox results into an indicator risk rating. Analysts review the evidence through a two-stage approval process before blocking an indicator.
+- **Cortex XSOAR response** — I automate malicious IP updates to Palo Alto Panorama address groups and verify group membership after execution. I also work on matching Splunk events to XSOAR incidents so closure notes and reasons stay in sync.
+
+## Toolkit
+
+| Area | Technologies |
+| --- | --- |
+| SIEM & observability | Splunk Enterprise, Splunk ES, Microsoft Sentinel, Gemini Data, Cribl, OpenTelemetry, Grafana |
+| Security automation | FortiSOAR, Cortex XSOAR, Python, Bash |
+| Cloud & containers | AWS, Amazon EKS, Azure, Google Cloud, Linux, Docker, Kubernetes, Helm |
+| Infrastructure & delivery | Terraform, Ansible, Git, GitHub Actions, Jenkins |
+| Application security | Black Duck SCA, Black Duck Detect, Coverity SAST |
+
+## Community & credentials
+
+**SplunkTrust Member (2025–2027)** · Splunk community leadership and technical contributions
+
+<details>
+<summary>Certifications &amp; accreditations · CKA, Terraform Associate, RHCE, CEH, Splunk and more</summary>
 
 ### DevOps & infrastructure
 
@@ -45,9 +64,11 @@ I’m a security consultant and tech lead with 9+ years of experience in cyberse
 - Palo Alto Networks Certified Security Automation Engineer (PCSAE)
 - Microsoft Certified: Security Operations Analyst Associate
 
-<details>
-<summary><strong>More Splunk and Cribl certifications &amp; accreditations</strong></summary>
+### Splunk architecture & consulting
 
+- Splunk Core Certified Consultant
+- Splunk Enterprise Certified Architect
+- Splunk Certified Cybersecurity Defense Architect
 - Splunk Enterprise Security Certified Admin
 - Splunk IT Service Intelligence Certified Admin
 - Splunk Cloud Certified Admin
@@ -59,23 +80,6 @@ I’m a security consultant and tech lead with 9+ years of experience in cyberse
 - Cribl Certified Observability Engineer (CCOE) User
 
 </details>
-
-## What I work on
-
-- **Security monitoring** — Design multisite Splunk clusters and collect Kubernetes logs with OpenTelemetry.
-- **Incident response** — Build FortiSOAR and Cortex XSOAR playbooks that enrich indicators, request analyst approval, and update firewall address groups.
-- **Application security** — Run Black Duck SCA dependency scans in restricted environments and set up Coverity for static analysis.
-- **CI/CD** — Provision self-hosted GitHub Actions runners on AWS and build Docker images for Amazon ECR.
-
-## Toolkit
-
-| Area | Technologies |
-| --- | --- |
-| SIEM & observability | Splunk Enterprise, Splunk ES, Microsoft Sentinel, Gemini Data, Cribl, OpenTelemetry, Grafana |
-| Security automation | FortiSOAR, Cortex XSOAR, Python, Bash |
-| Cloud & containers | AWS, Amazon EKS, Azure, Google Cloud, Linux, Docker, Kubernetes, Helm |
-| Infrastructure & delivery | Terraform, Ansible, Git, GitHub Actions, Jenkins |
-| Application security | Black Duck SCA, Black Duck Detect, Coverity SAST |
 
 <details>
 <summary>GitHub activity</summary>
