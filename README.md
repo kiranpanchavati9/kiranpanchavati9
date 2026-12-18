@@ -1,93 +1,55 @@
 <h1 align="center">Hi 👋, I'm Kiran Panchavati</h1>
-<h3 align="center">Splunk Consultant | Cyber Security Engineer | DevSecOps | SOAR Automation | Based in Abu Dhabi 🇦🇪</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kiranpanchavati9&label=Visitors&color=0e75b6&style=flat" alt="Profile Views" />
+  <strong>Tech Lead · Security Engineering & DevSecOps</strong><br>
+  Abu Dhabi, UAE 🇦🇪
 </p>
-
----
-
-### 🌟 About Me
-
-- 🔭 Currently Working On:
-  - **Splunk**
-  - **FortiSOAR**
-  - **Palo Alto Cortex XSOAR**
-  - **Microsoft Sentinel**
-  - **Gemini Data**
-  - **DevOps**
-
-- 📫 Reach me: **kiranpanchavati9@gmail.com**
-
----
-
-### 🌐 Connect With Me
-
-<p align="left">
-<a href="https://twitter.com/kiranpanchavat9" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/kiran-panchavati-65263b1a4" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://instagram.com/panchavati_kiran" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-</p>
-
----
-
-### 🛡️ SIEM & SOAR Tools
-
-<p>
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cortex%20XSOAR-FF6F00?style=for-the-badge&logo=paloalto-networks&logoColor=white"/>
-<img src="https://img.shields.io/badge/FortiSOAR-E60012?style=for-the-badge&logo=fortinet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/GeminiData-1E90FF?style=for-the-badge"/>
-</p>
-
----
-
-### 🛠️ DevSecOps & Cloud Skills
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" alt="Linux"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" alt="Git"/>
-<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="40" alt="Azure"/>
-<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="40" alt="Jenkins"/>
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="40" alt="GCP"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" alt="Docker"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="40" alt="Kubernetes"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" width="40" alt="Helm"/>
-<img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" width="40" alt="Grafana"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kiranpanchavati9&theme=tokyonight&show_icons=true&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiranpanchavati9&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://linkedin.com/in/kiran-panchavati-65263b1a4">LinkedIn</a> ·
+  <a href="mailto:kiranpanchavati9@gmail.com">Email</a> ·
+  <a href="https://twitter.com/kiranpanchavat9">X</a> ·
+  <a href="https://instagram.com/panchavati_kiran">Instagram</a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiranpanchavati9&theme=tokyonight&hide_border=true" />
-</p>
+I’m a security consultant and tech lead with 9+ years of experience in cybersecurity. I build distributed Splunk environments, automate incident response, and help engineering teams integrate security checks into their build pipelines.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kiranpanchavati9&theme=tokyo-night&hide_border=true" />
-</p>
+## Featured project · Deploying Splunk on AWS
 
+I split the deployment into two repositories so I can change how Splunk is configured independently of the AWS infrastructure.
 
+| Step | Repository | What it does |
+| --- | --- | --- |
+| 01 · Provision | [Terraform infrastructure](https://github.com/kiranpanchavati9/terraform-splunk-infrastructure) | Creates AWS infrastructure for distributed Splunk deployments using reusable modules and separate development and production environments. |
+| 02 · Configure | [Ansible automation](https://github.com/kiranpanchavati9/splunk-ansible-automation) | Installs and configures Splunk Enterprise across hosts using playbooks and roles. |
 
+## What I work on
+
+- **Security monitoring** — Design multisite Splunk clusters and collect Kubernetes logs with OpenTelemetry.
+- **Incident response** — Build FortiSOAR and Cortex XSOAR playbooks that enrich indicators, request analyst approval, and update firewall address groups.
+- **Application security** — Run Black Duck SCA dependency scans in restricted environments and set up Coverity for static analysis.
+- **CI/CD** — Provision self-hosted GitHub Actions runners on AWS and build Docker images for Amazon ECR.
+
+## Certifications
+
+- Certified Kubernetes Administrator (CKA)
+- Splunk Certified Cybersecurity Defense Architect
+
+## Toolkit
+
+| Area | Technologies |
+| --- | --- |
+| SIEM & observability | Splunk Enterprise, Splunk ES, Microsoft Sentinel, Gemini Data, Cribl, OpenTelemetry, Grafana |
+| Security automation | FortiSOAR, Cortex XSOAR, Python, Bash |
+| Cloud & containers | AWS, Amazon EKS, Azure, Google Cloud, Linux, Docker, Kubernetes, Helm |
+| Infrastructure & delivery | Terraform, Ansible, Git, GitHub Actions, Jenkins |
+| Application security | Black Duck SCA, Black Duck Detect, Coverity SAST |
+
+<details>
+<summary>GitHub activity</summary>
+
+![Kiran's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=kiranpanchavati9&theme=tokyo-night&hide_border=true)
+
+</details>
 
 ---
 
-### 🚀 Motto
-
-> _"Logs never lie — they reveal the truth when queried right!"_ 😄
-
----
+> “Logs never lie — they reveal the truth when queried right!” 😄
